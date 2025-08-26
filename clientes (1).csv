@@ -1,0 +1,16 @@
+id,nome,email,telefone,data_cadastro,saldo
+1,Ana Silva,ana.silva@gmail.com,"(11) 9999-0000, 9888-1111","08-12-2025",100.50
+2,João Souza,joao_souza@hotmail.com,"(21) 7777-2222","08-10-2025",200
+3,Paulo Lima,paulo.lima@empresa.com,,"08-09-2025",150.75
+4,Maria Oliveira,maria.oliveira@gmail.com,"(31) 8888-3333","11-08-2024",300
+5,Carla Dias,carla.dias@yahoo.com,"(41) 9999-4444, 9777-5555","07-15-2025",null
+6,Felipe Costa,felipe.costa@gmail.com,"(51) 6666-7777","12-30-2024",250
+7,Larissa Melo,larissa.melo@empresa.com,"(61) 5555-8888","01-01-2025",100
+8,Renato Alves,renato.alves@gmail.com,,"02-28-2025",null
+9,Juliana Rocha,juliana.rocha@hotmail.com,"(71) 3333-9999","03-03-2025",175
+10,Ricardo Martins,ricardo.martins@gmail.com,"(81) 2222-1111, 2111-2222","04-01-2025",null
+11,Aline Souza,aline.souza@empresa.com,"(91) 1234-5678","11-11-2024",80.25
+12,Bruno Lima,bruno.lima@gmail.com,"(32) 4444-5555","05-20-2025",null
+13,Camila Pereira,camila.pereira@hotmail.com,"(47) 5555-6666","06-10-2025",190
+14,Diego Santos,diego.santos@empresa.com,"(27) 7777-8888","07-07-2025",210
+15,Paula Mendes,paula.mendes@gmail.com,"(19) 9999-0000","10-10-2024",160
